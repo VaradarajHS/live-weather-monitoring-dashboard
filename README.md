@@ -39,3 +39,5 @@ Add screenshots here.
 3. Run the Python script
 4. Connect MySQL to Grafana
 5. Import dashboard.json
+<img width="1066" height="610" alt="Screenshot 2026-08-13 at 12 52 57 PM" src="https://github.com/user-attachments/assets/35b6d5cd-155c-44c6-a86d-5586fd34bdc3" />
+
